@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML in Canvas"
+  short_description: "Semantic HTML textures, overlays, and exports"
+  default_prompt: "Use $html-in-canvas to choose and validate the right native, polyfill, overlay, or capture-only HTML texture path for a web app or scene, including accessibility, transform sync, and engine-specific fallbacks."
